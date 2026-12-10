@@ -1,0 +1,5 @@
+# Local Worker secrets for `npm run dev:worker`.
+# Copy to .dev.vars (gitignored) and set a value.
+# In production this is a Worker secret — never commit the real value:
+#   cf workers secrets update JWT_SECRET --worker frc7598 --type secret_text
+JWT_SECRET=

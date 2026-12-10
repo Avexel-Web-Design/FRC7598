@@ -48,3 +48,8 @@ coverage/
 # Misc
 *.tgz
 *.map
+
+# Cloudflare
+.cloudflare/
+.dev.vars*
+!.dev.vars.example

@@ -33,6 +33,7 @@
         "@oxlint/plugins": "^1.96.0",
         "@tailwindcss/postcss": "^4.3.4",
         "@vitejs/plugin-react": "^6.3.1",
+        "cf": "^1.0.0",
         "gh-pages": "^6.3.0",
         "oxlint": "^1.95.0",
         "postcss": "^8.5.33",
@@ -40,7 +41,7 @@
         "tailwindcss": "^4.3.4",
         "typescript": "^7.0.2",
         "vite": "^8.4.1",
-        "wrangler": "^4.171.0"
+        "wrangler": "^4.173.0"
     },
     "scripts": {
         "dev": "vite",
@@ -50,10 +51,11 @@
         "preview": "vite preview",
         "android:bundle": "cd android && gradlew.bat bundleRelease",
         "android:clean": "cd android && gradlew.bat clean",
-        "dev:pages": "wrangler pages dev dist",
-        "migrate:local": "wrangler d1 migrations apply frc7598 --local",
+        "dev:worker": "cf dev",
+        "migrate:local": "cf d1 migrations apply cbfe2e3f-d4e9-4bc0-800b-2fc169ef044a --local",
         "predeploy": "npm run build",
-        "deploy": "gh-pages -d dist"
+        "deploy": "gh-pages -d dist",
+        "deploy:worker": "cf deploy"
     },
     "browserslist": {
         "production": [

@@ -29,11 +29,10 @@ export default defineConfig({
       allow: ['..'], // Allow serving files from parent directory
     },
     proxy: {
-      // Forward API calls to local Cloudflare Pages Functions dev server
+      // Forward API calls to the local Worker dev server (npm run dev:worker)
       '/api': {
-        target: 'http://127.0.0.1:8788',
+        target: 'http://127.0.0.1:8787',
         changeOrigin: true,
-        // Cloudflare Pages dev server serves functions under same origin; this proxy simplifies fetch('/api/...') in dev
       },
     },
   },

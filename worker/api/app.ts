@@ -1,5 +1,4 @@
 import { Hono } from 'hono';
-import { handle } from 'hono/cloudflare-pages';
 import login from './auth/login';
 import register from './auth/register';
 import { corsMiddleware, errorMiddleware } from './middleware';
@@ -29,11 +28,11 @@ app.route('/devices', devices);
 app.route('/uploads', uploads);
 app.route('/push', push);
 
-app.get('/health', (c) => c.json({ ok: true, env: 'pages', time: new Date().toISOString() }));
+app.get('/health', (c) => c.json({ ok: true, env: 'worker', time: new Date().toISOString() }));
 
 app.get('/', (c) => c.json({
   message: 'FRC7598 API',
   endpoints: ['/api/health', '/api/auth/login', '/api/auth/register']
 }));
 
-export const onRequest = handle(app);
+export default app;
