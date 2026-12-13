@@ -33,7 +33,7 @@
         "@oxlint/plugins": "^1.96.0",
         "@tailwindcss/postcss": "^4.3.4",
         "@vitejs/plugin-react": "^6.3.1",
-        "cf": "^1.0.0",
+        "cf": "^1.1.0",
         "gh-pages": "^6.3.0",
         "oxlint": "^1.95.0",
         "postcss": "^8.5.33",
