@@ -4,7 +4,7 @@
     "private": true,
     "dependencies": {
         "@capacitor/camera": "^9.0.0",
-        "@capacitor/core": "^9.0.0",
+        "@capacitor/core": "^9.1.1",
         "@capacitor/push-notifications": "^9.0.2",
         "@fortawesome/fontawesome-svg-core": "^7.3.1",
         "@fortawesome/free-regular-svg-icons": "^7.3.1",
@@ -15,7 +15,7 @@
         "@tailwindcss/forms": "^0.5.10",
         "@tailwindcss/typography": "^0.5.16",
         "framer-motion": "^14.14.0",
-        "hono": "^4.13.22",
+        "hono": "^5.0.1",
         "lucide-react": "^1.89.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -26,21 +26,21 @@
         "web-vitals": "^6.2.3"
     },
     "devDependencies": {
-        "@capacitor/android": "^9.0.0",
+        "@capacitor/android": "^9.1.1",
         "@capacitor/assets": "^4.0.0",
         "@capacitor/cli": "^9.0.0",
-        "@cloudflare/workers-types": "^5.20261202.1",
+        "@cloudflare/workers-types": "^5.20261209.1",
         "@oxlint/plugins": "^1.96.0",
         "@tailwindcss/postcss": "^4.3.4",
         "@vitejs/plugin-react": "^6.3.1",
-        "cf": "^1.0.0",
+        "cf": "^1.1.0",
         "gh-pages": "^6.3.0",
         "oxlint": "^1.95.0",
         "postcss": "^8.5.33",
         "shapefile": "^0.6.6",
         "tailwindcss": "^4.3.4",
         "typescript": "^7.0.2",
-        "vite": "^8.4.1",
+        "vite": "^8.4.2",
         "wrangler": "^4.173.0"
     },
     "scripts": {
